@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived, December 2026.** This app is no longer maintained, and there is no successor repo. The code stays here for reference.
+
 ## Rain Alert - Android Weather App
 
 Rain Alert is an Android application built using Kotlin and Jetpack Compose that helps users stay informed about potential rain and freezing conditions in their area. The app runs a background service to periodically check the weather and notifies the user when:
